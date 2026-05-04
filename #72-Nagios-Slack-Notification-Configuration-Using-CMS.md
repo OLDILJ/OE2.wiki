@@ -12,6 +12,8 @@ Slack workspace: operationseng-rck5174.slack.com
 $opt_domain: operationseng-rck5174.slack.com
 $opt_token: 07mrFlJcrpv5ztfjk3dRnHqM
 ```
+<img width="473" height="504" alt="Screenshot 2026-05-05 091806" src="https://github.com/user-attachments/assets/932c5930-8186-41e9-bc8c-71e2e344faae" />
+
 Place the above credentials in nagios.pl
 
 ### Manually test plugin before deploying
