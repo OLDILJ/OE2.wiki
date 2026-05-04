@@ -124,5 +124,18 @@ command_line /usr/lib/nagios/plugins/nagios.pl \
 
 ## Issues Encountered:
 ### nagios4 permissions problem. Fixed by changing ppt_services.cfg's group
+Error Message:
+
 <img width="573" height="164" alt="Screenshot 2026-05-05 085909" src="https://github.com/user-attachments/assets/74c97027-dd84-4a2f-87ba-c141035abf5d" />
 <img width="560" height="99" alt="Screenshot 2026-05-05 085640" src="https://github.com/user-attachments/assets/3db25cf6-504d-4f80-84cb-83b72f65e6ff" />
+
+Solution:
+Changing ppt_services.cfgs permission then restarting via puppet
+
+<img width="386" height="20" alt="image" src="https://github.com/user-attachments/assets/d1b9bf11-41bf-43a8-8e92-cad660413cf2" />
+
+<img width="367" height="17" alt="image" src="https://github.com/user-attachments/assets/f2c7e787-797e-47bb-ad37-f874ce03f5ff" />
+
+<img width="210" height="15" alt="image" src="https://github.com/user-attachments/assets/f946ddb1-1d26-43d6-aa46-3cfd02a04d28" />
+<img width="194" height="47" alt="image" src="https://github.com/user-attachments/assets/bd09ab95-8ac8-4bda-9755-512da6d99ad2" />
+
