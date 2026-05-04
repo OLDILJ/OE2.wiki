@@ -17,8 +17,25 @@ $opt_token: 07mrFlJcrpv5ztfjk3dRnHqM
 Place the above credentials in nagios.pl
 
 ### Manually test plugin before deploying
+First install Perl dependencies
+```
+sudo apt update
+sudo apt install -y libwww-perl libcrypt-ssleay-perl liblwp-protocol-https-perl
+dpkg -l libwww-perl libcrypt-ssleay-perl liblwp-protocol-https-perl | grep ^ii
 
+```
+Then run a manual test
+```
+chmod 0755 ~/nagios.pl
 
+perl ~/nagios.pl \
+-field slack_channel='#group-a' \
+-field HOSTALIAS="test-mgmt-x" \
+-field HOSTSTATE="UP" \
+-field HOSTOUTPUT="Lab 9.1 manual test -- plugin working correctly" \
+-field NOTIFICATIONTYPE="RECOVERY"
+```
+This should put a test message inside your slack channel
 
 
 ## Issues Encountered:
