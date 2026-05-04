@@ -2,13 +2,11 @@
 Configure Nagios to send host and service alerts to a Slack channel using your configuration management system.
 
 
-Step 1:
-Download Nagios Slack Plugin file
+### Download Nagios Slack Plugin file
 Image Here
 Explanation about what this does.
 
-Step 2:
-Configure plugin with workplace credentials
+### Configure plugin with workplace credentials
 
 ```
 Slack workspace: operationseng-rck5174.slack.com
