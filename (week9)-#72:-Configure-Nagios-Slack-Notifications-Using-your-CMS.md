@@ -1,0 +1,1 @@
+ Configure Nagios to send host and service alerts to a Slack channel using your configuration management system.
