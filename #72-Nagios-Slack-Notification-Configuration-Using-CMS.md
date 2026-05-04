@@ -1,4 +1,22 @@
- Configure Nagios to send host and service alerts to a Slack channel using your configuration management system.
+
+Configure Nagios to send host and service alerts to a Slack channel using your configuration management system.
+
+
+Step 1:
+Download Nagios Slack Plugin file
+Image Here
+Explanation about what this does.
+
+Step 2:
+Configure plugin with workplace credentials
+
+```
+Slack workspace: operationseng-rck5174.slack.com
+$opt_domain: operationseng-rck5174.slack.com
+$opt_token: 07mrFlJcrpv5ztfjk3dRnHqM
+```
+Place the above credentials in nagios.pl
+
 
 Issues:
 nargios4 not working. problem was file permissions problem 
