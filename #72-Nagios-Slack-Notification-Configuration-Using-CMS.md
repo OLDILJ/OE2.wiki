@@ -14,6 +14,8 @@ $opt_token: 07mrFlJcrpv5ztfjk3dRnHqM
 ```
 Place the above credentials in nagios.pl
 
+### Manually test plugin before deploying
+
 
 
 
