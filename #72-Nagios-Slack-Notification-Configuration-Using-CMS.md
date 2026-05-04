@@ -37,7 +37,88 @@ perl ~/nagios.pl \
 ```
 This should put a test message inside your slack channel
 
+## Build the puppet slack module
 
+### Create the module directory structure
+
+```
+sudo mkdir -p $MODPATH/nagios_slack/{manifests,files,templates}
+find $MODPATH/nagios_slack -type d
+```
+### Place the finished plugin file into the module
+
+```
+sudo cp ~/nagios.pl $MODPATH/nagios_slack/files/nagios.pl
+sudo chown -R puppet:puppet $MODPATH/nagios_slack/files/
+```
+then verify its there
+```
+ls -la $MODPATH/nagios_slack/files/nagios.pl
+```
+
+### Create install.pp
+Create install.pp in $MODPATH/nagios_slack/manifests/install.pp with the following code
+```
+class nagios_slack::install {
+  package { ['libwww-perl', 'libcrypt-ssleay-perl', 'liblwp-protocol-https-perl
+  ']:
+  ensure => present,
+  }
+
+  file { '/usr/lib/nagios/plugins/nagios.pl':
+    ensure => file,
+    owner => 'root',
+    group => 'root',
+    mode => '0755',
+    source => 'puppet:///modules/nagios_slack/nagios.pl',
+    require => Package['libwww-perl'],
+  }
+}
+```
+### Write config.pp
+Create config.pp in $MODPATH/nagios_slack/manifests/install.pp with the following code
+```
+class nagios_slack::config {
+  file { '/etc/nagios4/conf.d/slack_commands.cfg':
+    ensure => file,
+    owner => 'root',
+    group => 'nagios',
+    mode => '0644',
+    content => template('nagios_slack/slack_commands.cfg.erb'),
+    require => File['/usr/lib/nagios/plugins/nagios.pl'],
+    notify => Service['nagios4'],
+  }
+}
+```
+
+### Create ERB template
+The ERB template has the definitions for all of our commands
+```
+### Service notification command called when a service check reaches HARD state
+### Notify Slack
+define command {
+command_name notify-service-by-slack
+command_line /usr/lib/nagios/plugins/nagios.pl \
+-field slack_channel=#your-channel \
+-field HOSTALIAS="$HOSTNAME$" \
+-field SERVICEDESC="$SERVICEDESC$" \
+-field SERVICESTATE="$SERVICESTATE$" \
+-field SERVICEOUTPUT="$SERVICEOUTPUT$" \
+-field NOTIFICATIONTYPE="$NOTIFICATIONTYPE$"
+}
+
+### Host notification command Called when a host's UP/DOWN state changes 
+### Notify Slack
+define command {
+command_name notify-host-by-slack
+command_line /usr/lib/nagios/plugins/nagios.pl \
+-field slack_channel=#your-channel \
+-field HOSTALIAS="$HOSTNAME$" \
+-field HOSTSTATE="$HOSTSTATE$" \
+-field HOSTOUTPUT="$HOSTOUTPUT$" \
+-field NOTIFICATIONTYPE="$NOTIFICATIONTYPE$"
+}
+```
 ## Issues Encountered:
 nargios4 not working. problem was file permissions problem 
 <img width="573" height="164" alt="Screenshot 2026-05-05 085909" src="https://github.com/user-attachments/assets/74c97027-dd84-4a2f-87ba-c141035abf5d" />
