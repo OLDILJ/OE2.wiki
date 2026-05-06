@@ -1,4 +1,5 @@
-oe2groupd
+oe2groupd@gmail.com
+
 OperationsEngineering2GroupD!
 
 nagios:GroupD!
