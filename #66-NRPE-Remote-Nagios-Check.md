@@ -1,0 +1,1 @@
+Configure NRPE to monitor disk, CPU load, users, and processes on remote nodes using Puppet and integrate with Nagios
