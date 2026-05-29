@@ -3,12 +3,16 @@
 ```
 cd ~
 
-# Check the latest version at https://prometheus.io/download/
-wget https://github.com/prometheus/prometheus/releases/download/v2.53.4/
-prometheus-2.53.4.linux-amd64.tar.gz
-# Unpack and inspect
+# Download Prometheus v2.53.4
+wget https://github.com/prometheus/prometheus/releases/download/v2.53.4/prometheus-2.53.4.linux-amd64.tar.gz
+
+# Unpack the tarball
 tar -xvf prometheus-2.53.4.linux-amd64.tar.gz
+
+# Enter the directory
 cd prometheus-2.53.4.linux-amd64
+
+# Check contents
 ls
 ```
 You should see: prometheus, promtool, prometheus.yml, consoles/,
@@ -17,7 +21,10 @@ console_libraries/, ...
 ## Task 2: Read the default prometheus.yml
 
 Open prometheus.yml and skim it before changing anything:
-
+```
+nano prometheus.yml
+```
+add this
 ```
 # my global config
 global:
@@ -50,3 +57,10 @@ sudo ./prometheus --config.file=prometheus.yml
 # In a second terminal, allow port 9090 through the firewall:
 sudo ufw allow 9090/tcp
 ```
+# After Prometheus starts, open this in your browser:
+# http://<your-server-ip>:9090
+
+# Example:
+# http://app-d:9090
+# or
+# http://app-d.op-bit.nz:9090
