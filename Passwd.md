@@ -6,3 +6,4 @@ nagios:GroupD!
 
 website: nagiosadmin - GroupD!
 
+owncloud: group-d - GroupD!
