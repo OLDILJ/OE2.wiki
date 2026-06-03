@@ -32,4 +32,19 @@ was removed from the bottom of apache2.conf
 
 <img width="923" height="476" alt="image" src="https://github.com/user-attachments/assets/20d91161-0e83-4b75-b10e-4d0a7bc9e43d" />
 
-both working
+both working.
+
+webui not working
+
+cant read the file
+<img width="751" height="64" alt="image" src="https://github.com/user-attachments/assets/1b00278e-af8f-46b2-9308-fd9f401e6e80" />
+changed so i can read
+
+
+<img width="668" height="73" alt="image" src="https://github.com/user-attachments/assets/30e458c5-7434-4235-b37c-1e929896a196" />
+
+
+everything working 
+<img width="937" height="833" alt="image" src="https://github.com/user-attachments/assets/5d91dee6-aa80-4de2-a486-7fa369c9d79c" />
+
+
