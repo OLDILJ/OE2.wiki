@@ -19,3 +19,15 @@ some unsued code was removed
 
 this file was removed now the server is active 
 <img width="876" height="288" alt="image" src="https://github.com/user-attachments/assets/de84425d-41e6-4314-869b-7dc481127eea" />
+
+***
+# Apache
+<img width="1326" height="206" alt="image" src="https://github.com/user-attachments/assets/d1cf6ce6-13be-459e-b521-a320cc594efa" />
+
+error on line 229 
+```
+InvalidDirective ThisIsNotValid 
+``` 
+was removed from the bottom of apache2.conf
+
+
