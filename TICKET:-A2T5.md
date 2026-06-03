@@ -30,4 +30,6 @@ InvalidDirective ThisIsNotValid
 ``` 
 was removed from the bottom of apache2.conf
 
+<img width="923" height="476" alt="image" src="https://github.com/user-attachments/assets/20d91161-0e83-4b75-b10e-4d0a7bc9e43d" />
 
+both working
