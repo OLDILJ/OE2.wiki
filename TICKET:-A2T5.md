@@ -2,3 +2,10 @@ Nagios and Appachie2 are down
 <img width="918" height="748" alt="image" src="https://github.com/user-attachments/assets/c53077b3-9c85-46d6-894d-93634c5ee40f" />
 ## Logs
 <img width="914" height="566" alt="image" src="https://github.com/user-attachments/assets/6bd7abbf-679e-4261-987a-4816db007371" />
+ Auto-save of retention data completed successfully.
+[1780521043] Caught SIGTERM, shutting down...
+[1780521043] Successfully shutdown... (PID=639)
+[1780521043] Error in configuration file '/etc/nagios4/nagios.cfg' - Line 1390 (UNKNOWN VARIABLE)
+[1780521043] Error: Failed to process config file '/etc/nagios4/nagios.cfg'. Aborting
+
+Line 1390 is imoport and looking now
