@@ -80,6 +80,8 @@ sudo systemctl status prometheus
  
 You should see `Active: active (running)`. Open `http://20.58.177.131:9090` in your browser to confirm the Prometheus UI loads.
  
+<img width="872" height="205" alt="image" src="https://github.com/user-attachments/assets/9b2e2ff2-aee6-4f92-afdd-56740d4c0225" />
+
 ---
  
 ## Step 2 — Install the Node Exporter
