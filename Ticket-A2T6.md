@@ -48,3 +48,12 @@ echo "$(date): Update complete" >> "$LOG_DIR/update.log"
 
 applied that to all servers using puppet agent
 <img width="802" height="457" alt="image" src="https://github.com/user-attachments/assets/ea8a1e44-681c-47a1-98b2-fd46a49c3ea2" />
+
+
+Timer is active: systemctl list-timers
+Service executed successfully: update.service
+Script exists in /usr/local/bin
+Logs are written in /var/log/system_updates
+
+<img width="851" height="102" alt="image" src="https://github.com/user-attachments/assets/df67c560-3d93-4ddb-9c17-f9eddd9c5385" />
+(work on all but app-d)
