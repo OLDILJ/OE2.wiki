@@ -45,3 +45,6 @@ echo "$NOW" > "$LOCK_FILE"
 
 echo "$(date): Update complete" >> "$LOG_DIR/update.log"
 ```
+
+applied that to all servers using puppet agent
+<img width="802" height="457" alt="image" src="https://github.com/user-attachments/assets/ea8a1e44-681c-47a1-98b2-fd46a49c3ea2" />
